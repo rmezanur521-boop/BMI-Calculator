@@ -1,0 +1,95 @@
+*, *::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Poppins", sans-serif;
+     background: #ffcccc;
+     font-weight: 400;
+}
+h1,h2,h3,h4,h5,h6{
+    font-weight: 600;
+    margin: 0 0 15px;
+}
+#main{
+    background-image: linear-gradient(
+        #eb2f06,#f57761) ;
+    width: 90%;
+    padding: 35px 25px 25px;
+    margin: 25px auto 0;
+    border-radius: 25px; 
+    box-shadow: 0 0 10px #ddd;   
+}
+#main h1{
+    color: #fff;
+    font-size: 25px;
+    font-weight: 700;
+}
+#main h2{
+    color: black;
+    background: #c0bbbb;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: 900;
+    margin-bottom: 0;
+    font-size: 30px;
+}
+#main form{
+    margin: 15px 0;
+
+}
+#main label{
+    color: #fff;
+    font-size: 15px;
+    display: block;
+    font-weight: 600;
+}
+#main input{
+    background-image: linear-gradient(
+        #fb3509,#f58672) ;
+    width: 100%;
+    padding: 10px;
+    color: #ffff;
+    font-size: 15px;
+    border: 2px;
+    border-radius: 5px;
+    
+}
+input::placeholder{
+    color: #575555;
+}
+input:focus{
+    outline: none;
+}
+button{
+    margin-top: 10px;
+    padding: 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.5s;
+}
+button:hover{
+    background: #ddd;
+}
+.result, .info{
+    background: #ddd;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.result{
+    margin-bottom: 15px;
+    display: none;
+}
+
+.info p{
+    padding: 5px 0;
+}
